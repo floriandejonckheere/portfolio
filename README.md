@@ -1,6 +1,6 @@
 
 ![Continuous Integration](https://github.com/floriandejonckheere/portfolio/workflows/Continuous%20Integration/badge.svg)
-![Deployment](https://img.shields.io/github/deployments/floriandejonckheere/portfolio/production?label=Deployment)
+![Deployment](https://img.shields.io/github/deployments/floriandejonckheere/portfolio/github-pages?label=Deployment)
 
 # README
 
@@ -39,7 +39,7 @@ $ middleman build
 
 ## Deployment
 
-Github Actions automatically builds and deploys the website.
+GitHub Actions automatically builds the website and deploys it to GitHub Pages on every push to `master`.
 
 ## License
 
