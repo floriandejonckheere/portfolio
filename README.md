@@ -37,6 +37,15 @@ $ middleman server
 $ middleman build
 ```
 
+## Static files
+
+Place PDFs and other static files in `source/files/`. Middleman includes them in
+the build automatically, and GitHub Pages serves them at `/files/<filename>`
+(for example, `source/files/document.pdf` becomes `/files/document.pdf`).
+
+These files are public, even if they are not linked from the website. Do not put
+confidential files here.
+
 ## Deployment
 
 GitHub Actions automatically builds the website and deploys it to GitHub Pages on every push to `master`.
